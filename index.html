@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Volt — магазин современной электроники. Смартфоны, ноутбуки, наушники и аксессуары.">
+    <title>Volt — магазин электроники</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a class="logo" href="#home"><span>V</span>OLT</a>
+
+        <nav class="nav">
+            <a href="#categories">Каталог</a>
+            <a href="#products">Популярное</a>
+            <a href="#about">О магазине</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+
+        <a class="header-button" href="#products">Выбрать гаджет <span>↗</span></a>
+    </header>
+
+    <main>
+        <!-- Экран 1: главная -->
+        <section class="hero screen" id="home">
+            <div class="hero-content">
+                <div class="eyebrow"><span class="green-dot"></span> ТЕХНОЛОГИИ ДЛЯ ТВОЕЙ ЖИЗНИ</div>
+
+                <h1>Будущее<br>уже <span>здесь.</span></h1>
+
+                <p class="hero-text">
+                    Смартфоны, ноутбуки и гаджеты, которые вдохновляют
+                    каждый день. Найди устройство, подходящее именно тебе.
+                </p>
+
+                <div class="hero-buttons">
+                    <a class="button button-green" href="#categories">Смотреть каталог <span>→</span></a>
+                    <a class="simple-link" href="#about">Почему Volt? <span>↘</span></a>
+                </div>
+
+                <div class="rating">
+                    <div class="rating-stars">★★★★★</div>
+                    <p><strong>4.9 из 5</strong><br>по отзывам покупателей</p>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-circle"></div>
+                <a
+                    class="hero-photo photo-link"
+                    href="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=85"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Открыть фотографию смартфона"
+                >
+                    <img
+                        src="blacki.jpg"
+                        alt="Современный смартфон"
+                    >
+                </a>
+                <div class="floating-label">НОВАЯ КОЛЛЕКЦИЯ<br><strong>Уже в продаже</strong></div>
+                <span class="hero-side-text">DESIGNED FOR YOUR EVERYDAY</span>
+            </div>
+
+            <a class="scroll-note" href="#categories">Листайте вниз <span>↓</span></a>
+            <span class="screen-number">01 / 06</span>
+        </section>
+
+        <!-- Экран 2: категории -->
+        <section class="categories screen" id="categories">
+            <div class="section-heading scroll-reveal">
+                <div>
+                    <div class="eyebrow dark-eyebrow">ВЫБИРАЙ СВОЁ</div>
+                    <h2>Технологии<br><span>на каждый день.</span></h2>
+                </div>
+                <p>Всё необходимое для работы, общения,<br>отдыха и новых идей.</p>
+            </div>
+
+            <div class="category-grid">
+                <a class="category-card category-large scroll-reveal" href="#products">
+                    <img
+                        src="smartfon.jpg"
+                        alt="Современные смартфоны"
+                    >
+                    <span class="image-shade"></span>
+                    <span class="category-caption"><small>01 / КАТЕГОРИЯ</small><strong>Смартфоны</strong></span>
+                    <span class="round-arrow">↗</span>
+                </a>
+
+                <a class="category-card scroll-reveal" href="#products">
+                    <img src="nouts.jpg" alt="Ноутбук для работы и учёбы">
+                    <span class="image-shade"></span>
+                    <span class="category-caption"><small>02 / КАТЕГОРИЯ</small><strong>Ноутбуки</strong></span>
+                    <span class="round-arrow">↗</span>
+                </a>
+
+                <a class="category-card scroll-reveal" href="#products">
+                    <img
+                        src="naus.jpg"
+                        alt="Беспроводные наушники"
+                    >
+                    <span class="image-shade"></span>
+                    <span class="category-caption"><small>03 / КАТЕГОРИЯ</small><strong>Наушники</strong></span>
+                    <span class="round-arrow">↗</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Экран 3: популярные товары -->
+        <section class="products screen" id="products">
+            <div class="section-heading scroll-reveal">
+                <div>
+                    <div class="eyebrow dark-eyebrow">ВЫБОР ПОКУПАТЕЛЕЙ</div>
+                    <h2>Техника, которую<br><span>выбирают.</span></h2>
+                </div>
+                <a class="simple-link dark-link" href="#contacts">Все товары <span>↗</span></a>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card scroll-reveal">
+                    <a class="product-photo photo-link" href="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1000&q=85" target="_blank" rel="noopener noreferrer">
+                        <img src="novaxpro.jpg" alt="Смартфон Nova X Pro">
+                        <span class="product-badge">ХИТ ПРОДАЖ</span>
+                    </a>
+                    <div class="product-info">
+                        <span class="product-type">СМАРТФОНЫ</span>
+                        <h3>Nova X Pro</h3>
+                        <div class="product-bottom"><strong>89 990 ₽</strong><a href="#contacts" aria-label="Подробнее о Nova X Pro">↗</a></div>
+                    </div>
+                </article>
+
+                <article class="product-card scroll-reveal">
+                    <a class="product-photo photo-link" href="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1000&q=85" target="_blank" rel="noopener noreferrer">
+                        <img src="airbook16.webp" alt="Ноутбук AirBook 14">
+                        <span class="product-badge badge-white">НОВИНКА</span>
+                    </a>
+                    <div class="product-info">
+                        <span class="product-type">НОУТБУКИ</span>
+                        <h3>AirBook 14</h3>
+                        <div class="product-bottom"><strong>124 990 ₽</strong><a href="#contacts" aria-label="Подробнее об AirBook 14">↗</a></div>
+                    </div>
+                </article>
+
+                <article class="product-card scroll-reveal">
+                    <a class="product-photo photo-link" href="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=85" target="_blank" rel="noopener noreferrer">
+                        <img src="hds.jpg" alt="Наушники SoundBeat Max">
+                        <span class="product-badge badge-orange">−15%</span>
+                    </a>
+                    <div class="product-info">
+                        <span class="product-type">АУДИО</span>
+                        <h3>SoundBeat Max</h3>
+                        <div class="product-bottom"><strong>24 990 ₽ <del>29 990 ₽</del></strong><a href="#contacts" aria-label="Подробнее о SoundBeat Max">↗</a></div>
+                        </div>
+                </article>
+            </div>
+            </section>
+
+        <!-- Экран 4: предложение -->
+        <section class="promo screen">
+            <a
+                class="promo-photo photo-link"
+                href="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=85"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Открыть фотографию рабочего места с техникой"
+            >
+                <img
+                    src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=85"
+                    alt="Команда работает за компьютерами"
+                >
+            </a>
+            <div class="promo-overlay"></div>
+            <div class="promo-content scroll-reveal">
+                <div class="eyebrow"><span class="green-dot"></span> УМНАЯ ПОКУПКА — ПРОСТО</div>
+                <h2>Больше возможностей.<br><span>Меньше хлопот.</span></h2>
+                <p>Подберём устройство под твои задачи и бюджет. Поможем с настройкой и доставим заказ прямо к двери.</p>
+                <a class="button button-green" href="#contacts">Получить консультацию <span>→</span></a>
+            </div>
+            <span class="promo-caption">ТВОЯ ТЕХНОЛОГИЧНАЯ СРЕДА</span>
+        </section>
+
+        <!-- Экран 5: преимущества -->
+        <section class="about screen" id="about">
+            <div class="about-intro scroll-reveal">
+                <div class="eyebrow dark-eyebrow">ПОЧЕМУ VOLT</div>
+                <h2>Покупать технику<br><span>может быть легко.</span></h2>
+                <p>Никакой путаницы в характеристиках — только полезные советы, надёжные товары и внимательный сервис.</p>
+                <a class="simple-link dark-link" href="#contacts">Задать вопрос <span>↗</span></a>
+            </div>
+
+            <div class="feature-list">
+                <article class="feature scroll-reveal">
+                    <span class="feature-icon">↗</span>
+                    <div><h3>Быстрая доставка</h3><p>Привезём заказ от одного дня. Бесплатно при покупке от 10 000 ₽.</p></div>
+                    <span class="feature-number">01</span>
+                </article>
+                <article class="feature scroll-reveal">
+                    <span class="feature-icon">◇</span>
+                    <div><h3>Оригинальная техника</h3><p>Все товары проверены и имеют официальную гарантию.</p></div>
+                    <span class="feature-number">02</span>
+                </article>
+                <article class="feature scroll-reveal">
+                    <span class="feature-icon">♡</span>
+                    <div><h3>Помощь с выбором</h3><p>Подскажем, какое устройство подойдёт для ваших задач.</p></div>
+                    <span class="feature-number">03</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- Экран 6: контакты и финальный блок -->
+        <section class="contacts screen" id="contacts">
+            <div class="contacts-content scroll-reveal">
+                <div class="eyebrow"><span class="green-dot"></span> МЫ РЯДОМ</div>
+                <h2>Твой следующий<br><span>гаджет ждёт.</span></h2>
+                <p>Напиши нам — поможем подобрать технику, ответим на вопросы и расскажем о доставке.</p>
+                <a class="button button-light" href="mailto:hello@volt.ru">hello@volt.ru <span>↗</span></a>
+            </div>
+
+            <div class="contacts-decoration">V</div>
+
+            <footer class="footer">
+                <a class="logo" href="#home"><span>V</span>OLT</a>
+                <p>© 2025 Volt — техника для жизни</p>
+                <a href="#home">Наверх ↑</a>
+            </footer>
+        </section>
+    </main>
+
+</body>
+</html>
